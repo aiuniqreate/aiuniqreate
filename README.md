@@ -1,4 +1,4 @@
-<a href="https://aiuniqreate.github.io/neon-bike-ride/"><img src="https://raw.githubusercontent.com/aiuniqreate/neon-bike-ride/main/media/hero.jpg" width="100%" alt="Neon Bike Ride, a 3D scene that runs in the browser"></a>
+<a href="https://aiuniqreate.github.io/neon-bike-ride/"><img src="banner.jpg" width="100%" alt="Neon Bike Ride, a 3D scene that runs in the browser"></a>
 
 # Hi, I'm Nasim, founder of AIUNIQreate 👋
 
